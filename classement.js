@@ -8,7 +8,7 @@ function calculerClassement(matchs) {
     if (m.sd > m.se) a.pts += 3;
     else if (m.sd < m.se) b.pts += 3;
     else { a.pts++; b.pts++; }
-  }
+  
   return Object.values(equipes).sort((x, y) => y.pts - x.pts || y.diff - x.diff);
 }
 function afficher() {
