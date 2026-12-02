@@ -1,3 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f6f8;
+    color: #1b3a5c;
+}
+
+header {
+    background: #1b3a5c;
+    color: #ffffff;
+    padding: 1rem 2rem;
+}
+
+main {
+    padding: 1rem 2rem;
+}
+
+table {
+    border-collapse: collapse;
+    min-width: 320px;
+}
+
+th,
+td {
+    border: 1px solid #bfc8d2;
+    padding: 0.4rem 0.8rem;
+    text-align: left;
+}
+
+th {
+    background: #e8710a;
+    color: #ffffff;
+}
+
+footer {
+    padding: 1rem 2rem;
+    font-size: 0.85rem;
+}
 body { font-family: system-ui, sans-serif; margin: 0; background: #0f172a; color: #f1f5f9; }
 header { padding: 1.5rem; text-align: center; background: linear-gradient(90deg, #f77f00, #009e60); }
 main { text-align: center; }
