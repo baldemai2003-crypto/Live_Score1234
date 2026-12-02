@@ -49,7 +49,7 @@ $lu = Stockage::lire();
 verifier('un match ajoute est relu', count($lu) === 1 && $lu[0]['sd'] === 3);
 unlink($tmp . '/matchs.json');
 rmdir($tmp);
-verifier("test" , 2+2===6)
+
 echo "----\n";
 echo $total - $echecs . "/$total tests reussis\n";
 exit($echecs > 0 ? 1 : 0);
